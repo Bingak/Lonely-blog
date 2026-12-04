@@ -107,6 +107,12 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		// 子菜单
 		children: [
 			{
+				name: "LOVE NEST",
+				url: "https://love.lonelybing.top",
+				external: true,
+				icon: "material-symbols:favorite",
+			},
+			{
 				name: "GitHub",
 				url: "https://github.com/Bingak",
 				external: true,
