@@ -5,7 +5,7 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "",
 
 	// 公告内容
-	content: "最近太忙了，有时间再更新这几天的内容",
+	content: "庆祝一下，的新网站上线了! love.lonelybing.top ",
 
 	// 是否允许用户关闭公告
 	closable: true,
