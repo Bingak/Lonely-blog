@@ -1,7 +1,7 @@
 ---
 title: I am loving
 published: 2026-11-20
-description: 我碰见了一个女孩
+description: 我彻底爱上了一个女孩
 image: "https://img.lonelybing.top/file/post/1797172424093_1797172256342.webp"
 tags: [Life, Love]
 category: 生活
