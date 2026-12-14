@@ -1,5 +1,5 @@
 ---
-title: 后会有期之后：LOVE NEST 的全站实现复盘
+title: LOVE NEST
 published: 2026-12-04 00:45:00
 updated: 2026-12-11
 description: (12.11日更新站点已下线)一套纯静态 PHP 模板经构建期拍平后交给 Cloudflare Worker 运行，含 91 次提交、909 个构建文件、13 张 D1 板块行与两个 Durable Object 的完整结构与实现逻辑。
