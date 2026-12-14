@@ -362,9 +362,6 @@ export function isPageRequest(path) {
 
 文件头注释只保留一句运维说明：
 
-> 想恢复时把 `index.js` 里调用 `goodbyeResponse` 的那段分支删掉即可。
-
-==整站下线，内容代码一行未删。== 停运因此是一次可逆操作。
 
 ---
 

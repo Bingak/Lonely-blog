@@ -491,6 +491,6 @@ wrangler deploy                   # 等于 npm run deploy
 
 - 站点已于 2026-12-10 下线，仓库现为纯留档；模板与 Worker 可以直接部署到任何 Cloudflare 账号（记得更换 D1/DO 名称与密钥）。
 - 内容为私人生活数据，`site/data/content/*.json` 中留下的是占位快照，非线上真实数据。
-- 问题可开 issue，或邮件 `love[at]lonelybing.top`。
+- 问题可开 issue，或邮件 `support[at]lonelybing.top`。
 
 <span style="color:#8a8a8a"><span style="font-size:16px">后会有期。</span></span>
