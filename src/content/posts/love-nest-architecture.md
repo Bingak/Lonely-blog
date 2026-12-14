@@ -5,20 +5,17 @@ updated: 2026-12-11
 description: (12.11日更新站点已下线)一套纯静态 PHP 模板经构建期拍平后交给 Cloudflare Worker 运行，含 91 次提交、909 个构建文件、13 张 D1 板块行与两个 Durable Object 的完整结构与实现逻辑。
 image: "https://img.lonelybing.top/file/post/1797177617017_%E5%B0%81%E9%9D%A2.webp"
 tags: [博客, 后台, 工具, 记录]
-category: 全栈折腾
+category: 博客搭建
 pinned: false
 slug: love-nest-architecture
 ---
 
 # 复盘缘起
 
+***祝愿各位都能遇到真心相爱的彼此**
 <span style="font-size:28px">这个站已经关闭。</span>
 
-2026-12-10 推送了两笔提交：`6749af4` 让所有页面路由统一返回一页「后会有期」，`964e9a1` 为那一页加上 Umami 统计。此前不到七天，仓库累积了 **91 次提交**，首条是 `chore: LOVE NEST 正式发布（清空历史，内容数据已重置）`。
-
-这篇不是上线公告，而是一次<span style="color:#c9828a">**完整架构复盘**</span>：把一套已经上线、也确实稳定运行过的系统，按层拆一遍，并记录每一处取舍的判断依据。
-
-:spoiler[文中数字均按当前仓库重新统计，未引用旧文档。]`docs/代码块.md` 仍写着「单一大快照 `site/data/site-content.json`」「KV 缓存 token」「wrangler ^3」，这三条均已失效。本文以代码为准。
+2026-12-10 推送了两笔提交：`6749af4` 让所有页面路由统一返回一页「后会有期」。此前不到七天，仓库累积了 **91 次提交**
 
 ---
 

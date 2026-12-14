@@ -32,7 +32,7 @@ site/public/*.php          →  构建脚本拍平  →  deploy/worker/assets/  
 （23 个 PHP，38690 行）    （Python，535 行）   （909 文件，41.5 MB）   （622 行路由）
 ```
 
-站点本体已于 2026-12-10 下线，全站统一响应同一页「后会有期」：**没有删掉任何业务代码**，下线只是在 Worker 中增加一个分支。仓库保留完整实现，本文即为其 README 级留档。
+站点本体已于 2026-12-10 下线，全站统一响应同一页 后会有期
 
 ::github{repo="Bingak/LikeGirl-CE-Workers"}
 
