@@ -19,6 +19,14 @@
 		"enabled": true
 	},
 	{
+		"title": "试卷知识库",
+		"imgurl": "https://www.hehewo.com/assets/favicon.svg",
+		"desc": "高考真题逐题解析，答案默认折叠、卷首有答案速览",
+		"siteurl": "https://www.hehewo.com/",
+		"weight": 0,
+		"enabled": true
+	},
+	{
 		"title": "流欺の博客",
 		"imgurl": "https://q2.qlogo.cn/headimg_dl?dst_uin=1458619045&spec=0",
 		"desc": "嗯对就是个博客",
@@ -215,14 +223,6 @@
 		"imgurl": "https://x1shang.top/assets/mountain.jpg",
 		"desc": "真的是正经网站！！",
 		"siteurl": "https://xn--vnqp08bwj8a.xn--0iv.gay/",
-		"weight": 0,
-		"enabled": true
-	},
-	{
-		"title": "试卷知识库",
-		"imgurl": "https://www.hehewo.com/assets/favicon.svg",
-		"desc": "高考真题逐题解析，答案默认折叠、卷首有答案速览",
-		"siteurl": "https://www.hehewo.com/",
 		"weight": 0,
 		"enabled": true
 	}
