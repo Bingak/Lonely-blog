@@ -8,6 +8,8 @@ dist/
 build/
 .astro/
 .output/
+playwright-report/
+test-results/
 
 # 环境变量 (保护你的密钥)
 .env
@@ -61,3 +63,6 @@ Desktop.ini
 # 包管理器
 package-lock.json
 yarn.lock
+
+# 编辑器辅助工具
+.workbuddy

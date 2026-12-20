@@ -661,7 +661,7 @@ const socialLinks = profileConfig.links.map((link) => ({
 			const now = new Date();
 			for (const kind of ["month", "year"] as const) {
 				const fill = fills[kind];
-				const progress = panel.querySelector<HTMLElement>(
+				const progress = panel?.querySelector<HTMLElement>(
 					`[data-npp-progress='${kind}']`,
 				);
 				if (!fill || !progress) continue;
@@ -680,15 +680,15 @@ const socialLinks = profileConfig.links.map((link) => ({
 		}
 		function openPanel(): void {
 			cancelScheduledClose();
-			if (panel.classList.contains("is-open")) return;
-			panel.classList.add("is-open");
-			panel.setAttribute("aria-hidden", "false");
+			if (panel?.classList.contains("is-open")) return;
+			panel?.classList.add("is-open");
+			panel?.setAttribute("aria-hidden", "false");
 			replayFills();
 		}
 		function closePanel(): void {
 			cancelScheduledClose();
-			panel.classList.remove("is-open");
-			panel.setAttribute("aria-hidden", "true");
+			panel?.classList.remove("is-open");
+			panel?.setAttribute("aria-hidden", "true");
 		}
 		function scheduleClose(): void {
 			cancelScheduledClose();

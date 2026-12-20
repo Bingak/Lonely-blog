@@ -5,3 +5,7 @@ allowBuilds:
   workerd: true
 patchedDependencies:
   '@material/material-color-utilities@0.4.0': patches/@material__material-color-utilities@0.4.0.patch
+minimumReleaseAgeExclude:
+  - rehype-code-group@2.0.1
+overrides:
+  katex: "^0.19.1"

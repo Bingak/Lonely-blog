@@ -5,6 +5,12 @@
 		"avatarUrl": "https://avatars.githubusercontent.com/u/145867691?v=4",
 		"license": "NOASSERTION"
 	},
+	"bingak/likegirl-ce-workers": {
+		"description": "LikeGirl 5.2.1-CE fully static Cloudflare Workers port",
+		"language": "JavaScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/125661763?v=4",
+		"license": null
+	},
 	"bingak/miband-daily-word-practice": {
 		"description": "小米手环9Pro每日背单词小程序",
 		"language": "Python",
