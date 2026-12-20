@@ -2,13 +2,13 @@
 //   · 用 headless=new + 禁用自动化开关 + 真实 UA，尽量让 Turnstile 认为不是 bot
 //   · 先等 12s 让 Turnstile 自动/手动完成，再提交
 //   · 登录成功后逐页检查并截图
-// 运行：node tools_cdp_login.cjs
+// 运行：node tools/cdp-login.cjs（在 study-site/ 目录下）
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
 const CDP_PORT = 9223;
 const B = "https://study.lonelybing.top";
-const SHOT_DIR = path.join(__dirname, "tools_shots");
+const SHOT_DIR = path.join(__dirname, "shots");
 
 const j = (u) => new Promise((res, rej) => {
   http.get(u, (r) => { let d = ""; r.on("data", (c) => (d += c)); r.on("end", () => { try { res(JSON.parse(d)); } catch (e) { rej(e); } }); }).on("error", rej);

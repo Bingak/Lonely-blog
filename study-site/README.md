@@ -9,13 +9,19 @@
 study-site/
 ├── src/worker.js        # 门禁 Worker：登录页 + 会话校验 + 静态资源透传
 ├── public/              # 教程静态页（index.html 目录页 + 各阶段教程 html + exercises/ 练习与答案页）
-├── wrangler.toml        # Worker 配置（域名 / assets / 非机密变量）
+├── tools/               # 本站验证与诊断脚本（在 study-site/ 下用 node tools/<name>.cjs 运行）
+│   ├── local-login.cjs  # 本地全流程验证脚本（登录/鉴权/登出）
+│   ├── local-logout.cjs # 本地登出失效专项验证
+│   ├── online-check.cjs # 线上登出与练习页全量验证
+│   ├── cdp-login.cjs    # CDP 登录流程测试（截图写到 tools/shots/，已忽略）
+│   └── ts-*.cjs         # Turnstile 在 headless 浏览器里的诊断脚本
+├── wrangler.toml        # 线上部署配置（域名 / assets / 非机密变量）
 ├── wrangler.local.toml  # 本地链路测试配置（含明文弱密钥，仅本地 dev，勿部署）
-├── tools_local_login.cjs   # 本地全流程验证脚本（登录/鉴权/登出）
-├── tools_local_logout.cjs  # 本地登出失效专项验证
 ├── .dev.vars            # 本地开发机密（已 gitignore，勿提交）
-└── README_部署指南.md    # 本文件
+└── README.md            # 本文件
 ```
+
+> `study-site/tools/` 只放本站的验证与诊断脚本；负责把 md 转成 html 的 `tools\md2html.py` 在桌面学习计划源目录里，不在本仓库中。
 
 访问流程：
 
@@ -112,7 +118,7 @@ cd D:\Programing\Blog\study-site
 D:\Programing\Blog\node_modules\.bin\wrangler.cmd deploy --config wrangler.toml
 ```
 
-`tools\md2html.py` 会自动：生成自包含 HTML（自带 CSS、代码高亮、目录、顶部文档导航）、
+桌面源目录里的 `tools\md2html.py` 会自动：生成自包含 HTML（自带 CSS、代码高亮、目录、顶部文档导航）、
 同步拷贝到 `study-site\public\`（教程页放 `public/` 根，练习与答案页放 `public/exercises/<阶段名>/`），
 并清理 `public` 里源 md 已删除的孤儿 html。
 
@@ -127,14 +133,14 @@ D:\Programing\Blog\node_modules\.bin\wrangler.cmd deploy --config wrangler.toml
 cd D:\Programing\Blog\study-site
 # 终端 1
 D:\Programing\Blog\node_modules\.bin\wrangler.cmd dev --config wrangler.local.toml --port 8799 --ip 127.0.0.1
-# 终端 2
-node tools_local_login.cjs     # 未登录/登录/7 个页面/伪造会话/登出
-node tools_local_logout.cjs    # 登出后旧 Cookie 必须失效
+# 终端 2（均在 study-site/ 目录下执行）
+node tools/local-login.cjs     # 未登录/登录/7 个页面/伪造会话/登出
+node tools/local-logout.cjs    # 登出后旧 Cookie 必须失效
 ```
 
 > `wrangler.local.toml` 里的 `STUDY_*` 是明文弱值，**只用于本地，不要用它部署**。
 
-实测结果（2026-10-25，见 `_local_chain_test.txt`）：
+实测结果（2026-10-25）：
 
 | 步骤 | 结果 |
 |------|------|

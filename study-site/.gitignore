@@ -1,3 +1,6 @@
 .dev.vars
 node_modules/
 .wrangler/
+
+# 测试脚本生成物（cdp-login.cjs 的截图等）
+tools/shots/

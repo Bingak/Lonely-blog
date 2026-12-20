@@ -67,6 +67,9 @@ Defined in `src/content.config.ts`:
 - `src/utils/` — content sorting, crypto (encrypted posts), date formatting, image processing/LQIP, TOC generation
 - `src/pages/` — Astro file-based routing
 - `scripts/` — build-time utilities (`generate-lqips.ts`, `generate-vndb-covers.ts`, `subset-fonts.ts`, `new-post.js`, `new-dynamic.js`)
+- `worker/index.js` — blog Cloudflare Worker API (changelog proxy, friend-link applications, admin login); deployed via root `wrangler.jsonc`
+- `study-site/` — independent C-language study site Worker (`study.lonelybing.top`): own `wrangler.toml` / `wrangler.local.toml`, static pages in `public/`, verification and diagnostic scripts in `tools/`, maintenance guide in `README.md`; not part of the Astro build
+- `docs/` — translated READMEs (`README.en.md`, `ja`, `ko`, `zh-TW`)
 
 ### Path Aliases (tsconfig.json)
 
@@ -95,4 +98,3 @@ LQIP data is generated into `src/constants/lqips.json` and committed — regener
 - **Vercel** (default, `vercel.json`)
 - **Cloudflare Workers** (`wrangler.jsonc`, set `CF_WORKERS` env var)
 - Static output to `dist/`
-

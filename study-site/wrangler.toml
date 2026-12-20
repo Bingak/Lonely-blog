@@ -24,5 +24,5 @@ run_worker_first = true
 # 根路径 "/" 由 worker.js 显式改写成 /index.html。
 html_handling = "none"
 
-# 机密用 wrangler secret put 写入（见 README_部署指南.md）：
+# 机密用 wrangler secret put 写入（见 README.md）：
 #   STUDY_USER / STUDY_PASS / STUDY_SESSION_SECRET / TURNSTILE_SECRET_KEY

@@ -162,7 +162,7 @@ The Live2D model is from Bilibili user [木果阿木果](https://space.bilibili.
 
 ## License
 
-This project is licensed under the [MIT license](https://mit-license.org/), see [LICENSE](./LICENSE) for details.
+This project is licensed under the [MIT license](https://mit-license.org/), see [LICENSE](../LICENSE) for details.
 
 **Copyright Notices:**
 

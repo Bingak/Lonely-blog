@@ -68,6 +68,29 @@
 
 顺便说一句：本文只是魔改记录，不是主题发行版. 想用原版请移步 [Firefly 仓库](https://github.com/CuteLeaf/Firefly)，使用文档在 [docs-firefly.cuteleaf.cn](https://docs-firefly.cuteleaf.cn/).
 
+## 仓库结构
+
+```
+Blog/
+├── src/                    # 博客源码：pages / components / config / content 等（遵循 Firefly 约定）
+├── public/                 # 博客静态资源（构建时原样复制到 dist/）
+├── scripts/                # 构建与脚手架脚本（LQIP、字体子集、Pagefind、new-post 等）
+├── patches/                # pnpm patch 补丁
+├── worker/index.js         # 博客的 Cloudflare Worker API（更新日志、友链申请、后台登录等）
+├── wrangler.jsonc          # 博客的 Cloudflare 部署配置
+├── study-site/             # 独立子项目：C 语言学习站（study.lonelybing.top）
+│   ├── src/worker.js       # 登录门禁 Worker
+│   ├── public/             # 教程、练习与答案静态页
+│   ├── tools/              # 验证与诊断脚本（截图等生成物写到 tools/shots/，已忽略）
+│   ├── wrangler.toml       # 学习站线上部署配置
+│   ├── wrangler.local.toml # 学习站本地链路测试配置（仅本地）
+│   └── README.md           # 学习站部署与维护指南
+├── docs/                   # 多语言 README（en / ja / ko / zh-TW）
+├── AGENTS.md / CLAUDE.md   # 仓库约定与架构说明（给 AI 协作者）
+├── README.md               # 本文件
+└── astro.config.mjs 等     # Astro / TS / Biome / PostCSS / Pagefind 根配置文件
+```
+
 ## 常用命令
 
 | 用途 | 命令 |

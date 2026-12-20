@@ -1,7 +1,7 @@
 // 本地 wrangler dev 全流程验证：用 Turnstile 官方测试密钥（任何 token 都通过），
 // 验证 handleLogin -> signSession -> verifySession -> 静态资源透传 整条链路，
 // 特别是新增的 /exercises/... 路由在登录后能否正确返回 HTML（而非登录页）。
-// 运行：node tools_local_login.cjs
+// 运行：node tools/local-login.cjs（在 study-site/ 目录下）
 const http = require("http");
 
 const PORT = process.env.PORT || 8799;
