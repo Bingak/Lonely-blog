@@ -217,5 +217,13 @@
 		"siteurl": "https://xn--vnqp08bwj8a.xn--0iv.gay/",
 		"weight": 0,
 		"enabled": true
+	},
+	{
+		"title": "试卷知识库",
+		"imgurl": "https://www.hehewo.com/assets/favicon.svg",
+		"desc": "高考真题逐题解析，答案默认折叠、卷首有答案速览",
+		"siteurl": "https://www.hehewo.com/",
+		"weight": 0,
+		"enabled": true
 	}
 ]
