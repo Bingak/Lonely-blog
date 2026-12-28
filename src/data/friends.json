@@ -225,5 +225,13 @@
 		"siteurl": "https://xn--vnqp08bwj8a.xn--0iv.gay/",
 		"weight": 0,
 		"enabled": true
+	},
+	{
+		"title": "鉴业の小站",
+		"imgurl": "https://jianye.pages.dev/avatar.png",
+		"desc": "愿我们拥有的时候不要毁， 失去的时候不要悔。",
+		"siteurl": "https://jianye.pages.dev/",
+		"weight": 0,
+		"enabled": true
 	}
 ]
