@@ -479,6 +479,23 @@ html:not([data-wallpaper-mode="none"]) body.wallpaper-transparent .dynamic-year-
 	border-radius: inherit;
 }
 
+/* 多图宫格：动态照片铺满方形裁切区，避免竖图溢出后裁掉播放按钮 */
+.page-gallery-grid[data-layout="grid"] .page-gallery-grid-item > live-photo.live-photo {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	border-radius: inherit;
+}
+
+.page-gallery-grid[data-layout="grid"] .page-gallery-grid-item > live-photo.live-photo > img,
+.page-gallery-grid[data-layout="grid"] .page-gallery-grid-item > live-photo.live-photo > video {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
 .page-gallery-grid[data-layout="single"] img {
 	width: auto;
 	max-width: min(100%, 36rem);
